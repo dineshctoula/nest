@@ -1,0 +1,10 @@
+ day 3: Project folder structure
+
+ - main file src ko main.ts bata start hunxa  
+ -app.module.ts  chae main module ho jaha sabai module wrapped up bhako hunxa 
+ -controller is used for handling requests
+ -service module is used for business logic
+
+
+
+
