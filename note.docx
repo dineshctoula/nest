@@ -6,5 +6,8 @@
  -service module is used for business logic
 
 
-
-
+day 4:
+ - modules in nestjs
+  module is the grooup of interelated components 
+  - user module pahila banauney ane tesh paxi app.module.ts ma import garnu parxah
+  
