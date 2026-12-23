@@ -12,4 +12,9 @@ export class UsersController {
         return this.usersService.getUser();
     }
 
+
+    @Get('profile')
+    getProfile() {
+    return { name: 'John Doe', age: 30, email: 'john.doe@example.com' };
+}       
 }
