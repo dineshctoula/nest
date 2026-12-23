@@ -16,3 +16,9 @@ day 4:
 
 day 5: controller
 - controller banayera matra hudaena module ma register pane garnu parcha 
+
+
+day 6: services
+-   service lai user module that is project module ma register garnu parcha
+- create gareko module lail chae main module that is app.module.ts ma register garne
+

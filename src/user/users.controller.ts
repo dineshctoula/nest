@@ -1,4 +1,3 @@
-
 import { Controller, Get } from '@nestjs/common';
 import { UsersService } from './users.service';
 
@@ -11,10 +10,8 @@ export class UsersController {
     getUsers() {
         return this.usersService.getUser();
     }
-
-
-    @Get('profile')
-    getProfile() {
-    return { name: 'John Doe', age: 30, email: 'john.doe@example.com' };
-}       
+    @Get('count')
+    getCount() {
+        return { totalUsers: this.usersService.getTotalUser() };
+    }
 }
