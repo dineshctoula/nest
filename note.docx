@@ -22,3 +22,11 @@ day 6: services
 -   service lai user module that is project module ma register garnu parcha
 - create gareko module lail chae main module that is app.module.ts ma register garne
 
+
+day 7: Dependency injection
+
+ - khana order garda readymade food banauxa which is called dependency injection
+ - loosely coupled hunxa yo chae. 
+ - due to constructor injectable , we could use Depenedncy injection
+ -IOC= automatically 
+ ioc- पहिले हामी आफैँ object बनाउँथ्यौँ, तर IoC मा object बनाउने र व्यवस्थापन गर्ने काम framework ले गर्छ।
