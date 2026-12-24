@@ -30,3 +30,12 @@ day 7: Dependency injection
  - due to constructor injectable , we could use Depenedncy injection
  -IOC= automatically 
  ioc- पहिले हामी आफैँ object बनाउँथ्यौँ, तर IoC मा object बनाउने र व्यवस्थापन गर्ने काम framework ले गर्छ।
+
+
+
+ day 8: Providers
+
+ - NestJS मा Providers भनेको त्यस्ता classes हुन् जसले कुनै विशेष काम (कामको logic) गर्छन् र आवश्यक परेको ठाउँमा प्रयोग गर्न सकिन्छ।
+ - provider pane module ma register hunu parcha 
+
+ 
