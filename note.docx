@@ -38,4 +38,7 @@ day 7: Dependency injection
  - NestJS मा Providers भनेको त्यस्ता classes हुन् जसले कुनै विशेष काम (कामको logic) गर्छन् र आवश्यक परेको ठाउँमा प्रयोग गर्न सकिन्छ।
  - provider pane module ma register hunu parcha 
 
+ day 9: Routes and routes parameters
+ -
+ inside param multiple dynamic value pass garna milxa
  

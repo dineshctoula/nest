@@ -1,4 +1,4 @@
-import { Controller, Get } from '@nestjs/common';
+import { Controller, Get, Param } from '@nestjs/common';
 import { UsersService } from './users.service';
 
 @Controller('user')
@@ -6,12 +6,11 @@ export class UsersController {
 
     constructor(private readonly usersService: UsersService) {}
 
-    @Get()
-    getUsers() {
-        return this.usersService.getUser();
-    }
-    @Get('count')
-    getCount() {
-        return { totalUsers: this.usersService.getTotalUser() };
+    @Get(':userId/order/:orderId')
+    getUser(
+        @Param('userId') userId: string,
+        @Param('orderId') orderId: string
+    ) {
+        return this.usersService.getUser(userId, orderId);
     }
 }
