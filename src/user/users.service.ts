@@ -3,14 +3,10 @@ import { Injectable } from '@nestjs/common';
 @Injectable()
 export class UsersService {
 
-    private users = ['dinesh', 'dipak', 'pratik'];
-
-    getUser(userId: string, orderId: string) {
-        const user = this.users[parseInt(userId, 10) - 1];
-
+    getUsers(city: string, role: string) {
         return {
-            user: user ?? 'User not found',
-            orderId: orderId
+            city: city,
+            role: role
         };
     }
 }

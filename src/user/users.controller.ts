@@ -1,16 +1,17 @@
-import { Controller, Get, Param } from '@nestjs/common';
+import { Controller, Get, Query } from '@nestjs/common';
 import { UsersService } from './users.service';
 
-@Controller('user')
+@Controller('users')
 export class UsersController {
 
     constructor(private readonly usersService: UsersService) {}
 
-    @Get(':userId/order/:orderId')
-    getUser(
-        @Param('userId') userId: string,
-        @Param('orderId') orderId: string
+    @Get()
+    getUsers(
+        @Query('city')  city: string ,
+        @Query('role') role: string,
+        // @Query('limit') limit: string
     ) {
-        return this.usersService.getUser(userId, orderId);
+        return this.usersService.getUsers(city, role);
     }
 }
