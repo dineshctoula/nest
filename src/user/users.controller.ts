@@ -1,17 +1,18 @@
-import { Controller, Get, Query } from '@nestjs/common';
-import { UsersService } from './users.service';
+import { Body, Controller, Get, Post } from '@nestjs/common';
 
 @Controller('users')
 export class UsersController {
 
-    constructor(private readonly usersService: UsersService) {}
+    @Post()
+    createUser(@Body() body: any) {
+        return {
+            name: body.name,
+            email: body.email,
+        };
+    }
 
     @Get()
-    getUsers(
-        @Query('city')  city: string ,
-        @Query('role') role: string,
-        // @Query('limit') limit: string
-    ) {
-        return this.usersService.getUsers(city, role);
+    getUser() {
+        return "all users";
     }
 }
