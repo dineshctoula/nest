@@ -1,18 +1,23 @@
-import { Body, Controller, Get, Post } from '@nestjs/common';
+import { Body, Controller, Get, HttpCode, Post } from '@nestjs/common';
 
 @Controller('users')
 export class UsersController {
 
-    @Post()
-    createUser(@Body() body: any) {
-        return {
-            name: body.name,
-            email: body.email,
-        };
-    }
-
     @Get()
     getUser() {
-        return "all users";
+        return ["dinesh", "dipak"];
+    }
+
+    @Post()
+    @HttpCode(200)
+    createUser(@Body('name') name: string) {
+        return {
+            success: true,
+            message: "user created successfully",
+            data: {
+                name,
+                
+            }
+        };
     }
 }
